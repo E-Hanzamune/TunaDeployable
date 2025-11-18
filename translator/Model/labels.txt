@@ -40,3 +40,6 @@
 39 Z
 40 M
 41 N
+42 Remove
+43 RemoveAll
+44 ChangeModel
